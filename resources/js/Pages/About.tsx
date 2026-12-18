@@ -90,9 +90,9 @@ export default function About({ story, vision, mission, values, objectives, deve
                     </Reveal>
                     <Reveal delay={120}>
                         <div id="development" className="scroll-mt-24 rounded-3xl border border-border bg-card p-8 sm:p-10">
-                            <Eyebrow>Where we are now</Eyebrow>
-                            <h2 className="mt-3 text-2xl font-medium sm:text-3xl">Building the organisation behind the mission.</h2>
-                            <p className="mt-4 text-muted-foreground">
+                            {/* <Eyebrow>Where we are now</Eyebrow> */}
+                            <h2 className="mt-3 text-2xl font-medium sm:text-3xl">Connect with us.</h2>
+                            {/* <p className="mt-4 text-muted-foreground">
                                 PHDS is putting its foundations in place. Our current organisational development work includes:
                             </p>
                             <ul className="mt-6 space-y-3">
@@ -102,7 +102,7 @@ export default function About({ story, vision, mission, values, objectives, deve
                                         <span>{item}</span>
                                     </li>
                                 ))}
-                            </ul>
+                            </ul> */}
                             <div className="mt-8 flex flex-wrap gap-3">
                                 <ButtonLink href={routes.board} variant="primary" arrow>Meet the board</ButtonLink>
                                 <ButtonLink href={routes.getInvolved} variant="outline">Partner with us</ButtonLink>
