@@ -26,7 +26,7 @@ export default function About({ story, vision, mission, values, objectives, deve
             <PageHero
                 eyebrow="About PHDS"
                 title="Our story"
-                lede="Born from the lived experience of a board whose roots are in Lambwe Valley, on the Lake Victoria basin."
+                lede="Born from the lived experience of a board whose roots are on the shores of Lake Victoria."
                 image="/images/landing-site.jpg"
                 crumbs={[{ label: 'Home', href: routes.home }, { label: 'Our story' }]}
             />

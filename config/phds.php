@@ -57,19 +57,19 @@ return [
     ],
 
     'vision' => 'A thriving planet for humans and all life forms.',
-    'mission' => 'To provide regenerative solutions for the health of the planet, communities and ecosystems through interdisciplinary action.',
+    'mission' => 'To provide regenerative solutions for the health of the planet, communities and ecosystems through transdisciplinary action.',
 
     'quote' => 'Planetary Health and Development Stewards works closely with communities to address the pressing issues of global health, poverty, biodiversity loss and climate change through interdisciplinary, multisectoral and evidence-based approaches.',
 
     'story' => [
-        'Our story is born from the lived experiences of our founding board of directors, who hail from Lambwe Valley in the Lake Victoria basin of Kenya. This region, like many places on Earth, faces a poly crisis that poses an existential threat to all forms of life.',
-        'We are acutely aware that human activity has the most profound negative impact on the planet. From climate change to environmental degradation, the effects are felt across ecosystems and human populations, leading to biodiversity loss, disease, hunger and poverty.',
+        'Our story is born from the lived experiences of our founding board of directors, who hail from Lambwe Valley in the Lake Victoria basin of Kenya. This region, like many places on Earth, faces a polycrisis that poses an existential threat to all forms of life.',
+        'We are acutely aware that human activity has the most profound impact on the health of the planet. From climate change to environmental degradation, the effects are felt across ecosystems and human populations, leading to biodiversity loss, disease, hunger and poverty.',
         'We identified unsustainable use of natural resources, policy gaps, the exclusion of local communities from decision making and inadequate financial resourcing as key drivers of poverty, disease, socio-political instability and environmental degradation.',
         'These challenges are not limited to our community. They affect millions of others around the world. Through reflection and inquiry, we are putting planetary health stewardship into practice as a conscious and unifying approach to promote human development and ecosystem regeneration.',
     ],
 
     'values' => [
-        ['title' => 'Stewardship', 'body' => 'Responsible use of resources and the natural systems that sustain us.', 'icon' => 'leaf'],
+        ['title' => 'Stewardship', 'body' => 'Safeguarding and responsible use of resources and the natural systems that sustain us.', 'icon' => 'leaf'],
         ['title' => 'Community', 'body' => 'Partnership and collaboration across sectors.', 'icon' => 'users'],
         ['title' => 'Innovation', 'body' => 'Transforming ideas into impactful and scalable solutions.', 'icon' => 'lightbulb'],
         ['title' => 'Regeneration', 'body' => 'Thriving ecosystems for humans and all life forms.', 'icon' => 'sprout'],
@@ -77,11 +77,11 @@ return [
     ],
 
     'objectives' => [
-        'Promote interdisciplinary action to mitigate the impact of human disruptions to the Earth\'s natural systems and all life on Earth.',
-        'Promote interdisciplinary collaboration to safeguard the livelihoods of communities impacted by climate change.',
+        'Promote transdisciplinary action to mitigate the impact of human disruptions to the Earth\'s natural systems.',
+        'Establish transdisciplinary collaborations to safeguard the livelihoods and health of communities impacted by climate change and disease.',
         'Promote evidence-based policy and advocacy for planetary health.',
         'Promote innovation and the adaptation of technology at the intersection of planetary health and human development.',
-        'Build the capacity of frontline workers in related sectors to advocate for planetary health.',
+        'Build the capacity of frontline workers in Global Health and Sustainability.',
     ],
 
     'pillars' => [
@@ -167,17 +167,16 @@ return [
             'summary' => 'Falling catches are putting fishing communities under pressure. We look at what is driving the decline and who is left out of the decisions.',
             'intro' => 'Across the lake, fishers return with less each season. Is it over-fishing? Is it the loss of fish populations to environmental hazards? Both are part of the story, and both are rooted in how the lake is used and governed.',
             'groups' => [
-                ['heading' => 'Pressure on fish stocks', 'items' => [
+                ['heading' => 'Pressure on ecosystems', 'items' => [
                     'Biodiversity loss',
-                    'Use of illegal fishing gear',
-                    'Human encroachment on fish breeding areas',
-                    'Knowledge gaps on destructive fishing practices',
-                    'Challenges with surveillance and reporting',
+                    'Human encroachment on wetlands',
+                    'Knowledge gaps in environmental stewardship',
+                    'Challenges with ecosystem monitoring',
                 ]],
                 ['heading' => 'A changing lake economy', 'items' => [
-                    'A growing number of cage fish farms',
-                    'Policy gaps, with minimal representation of local communities',
-                    'Conflicts between cage owners and other fishers over fishing space',
+                    'Industrial-scale fisheries including cage fish farming',
+                    'Limited representation of local communities in policy development',
+                    'Conflicts over natural resources',
                 ]],
             ],
         ],
@@ -197,7 +196,7 @@ return [
                     'Abandoned fishing vessels',
                     'Fisherfolk migrating to new locations or to other economic activities',
                 ]],
-                ['heading' => 'Climate related conflict', 'items' => [
+                ['heading' => 'Climate-related conflict', 'items' => [
                     'Disputes arising from dwindling or unpredictable catches',
                     'Boats impounded for crossing into another BMU\'s fishing area',
                     'Unclear boundaries: how would a fisher know where one BMU ends and the next begins?',
@@ -213,7 +212,7 @@ return [
             'image' => '/images/tomato-farm.jpg',
             'gallery' => [],
             'hook' => 'Feeding people without wearing out the land.',
-            'summary' => 'Food production, agrochemicals, wetlands and forest cover are all under strain. We look for farming that restores rather than depletes.',
+            'summary' => 'Food production, agriculture, wetlands and forest cover are all under strain. We look for farming that restores rather than depletes.',
             'intro' => 'Food production is falling and malnutrition is rising. Farming practices that harm soil, water and people are common, and the land that supports communities is being worn away.',
             'groups' => [
                 ['heading' => 'Land and food', 'items' => [
@@ -234,7 +233,7 @@ return [
             'image' => '/images/health-outreach.jpg',
             'gallery' => [],
             'hook' => 'Health follows the livelihood.',
-            'summary' => 'Local economic activity shapes how disease spreads. We design health work around the way people actually earn a living.',
+            'summary' => 'Climate, economic activities, culture and migration intersect to shape health systems. We design health interventions around lived experiences of the community.',
             'intro' => 'The way people earn a living on the lakeshore shapes who gets sick and who gets care. Health programmes work best when they meet people where they work.',
             'groups' => [
                 ['heading' => 'Why livelihoods matter for health', 'items' => [
@@ -280,7 +279,7 @@ return [
                 ['heading' => 'Possible research areas', 'items' => [
                     'Access to digital technologies',
                     'Land use and agricultural productivity',
-                    'Cross border migration',
+                    'Cross-border migration',
                     'Population health',
                     'Market information systems',
                     'Community health',
